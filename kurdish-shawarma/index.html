@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2b1711">
+  <meta name="description" content="Курдіш — свіжа та соковита шаурма. Обирай свій розмір і смакуй!">
+  <title>Курдіш — шаурма, яку хочеться ще</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до основного вмісту</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="Курдіш — на головну"><span class="brand-mark">К</span><span>КУРДІШ<span class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" aria-label="Відкрити меню" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
+      <nav id="main-nav" class="main-nav" aria-label="Головна навігація">
+        <a href="#menu">Меню</a><a href="#about">Про нас</a><a href="#contacts">Контакти</a>
+        <button class="btn btn-small js-order">Замовити <span aria-hidden="true">↗</span></button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-shade"></div>
+      <div class="container hero-content">
+        <p class="eyebrow"><span></span> СВІЖО. СОКОВИТО. ПО-СПРАВЖНЬОМУ.</p>
+        <h1>ТВОЯ ШАУРМА.<br><em>ТВОЇ ПРАВИЛА.</em></h1>
+        <p class="hero-copy">Гаряча, соковита та щедра на начинку. Коли хочеться чогось справді смачного — обирай «Курдіш».</p>
+        <div class="hero-actions"><a class="btn" href="#menu">Обрати шаурму <span aria-hidden="true">→</span></a><a class="text-link" href="#about">Дізнатись більше <span aria-hidden="true">↓</span></a></div>
+        <div class="hero-note"><span class="note-line"></span> ЗРОБЛЕНО ЗІ СМАКОМ</div>
+      </div>
+      <div class="hero-sticker" aria-label="Смачно до останнього шматочка"><span>СМАЧНО</span><strong>до<br>останнього<br>шматочка</strong></div>
+    </section>
+
+    <section class="benefits section-pad">
+      <div class="container benefits-grid">
+        <article class="benefit"><span class="benefit-icon" aria-hidden="true">✦</span><div><h2>Свіжа випічка</h2><p>Лаваш, який ідеально тримає начинку.</p></div></article>
+        <article class="benefit"><span class="benefit-icon" aria-hidden="true">✳</span><div><h2>Якісні інгредієнти</h2><p>Добираємо продукти, щоб кожен шматочок був смачним.</p></div></article>
+        <article class="benefit"><span class="benefit-icon" aria-hidden="true">↗</span><div><h2>Швидка подача</h2><p>Готуємо після замовлення — без зайвого очікування.</p></div></article>
+      </div>
+    </section>
+
+    <section class="menu-section section-pad" id="menu">
+      <div class="container">
+        <div class="section-heading"><div><p class="eyebrow dark-eyebrow">ОБИРАЙ СВОЄ</p><h2>МЕНЮ <span>КУРДІШ</span></h2></div><p class="heading-side">Три розміри. Один великий смак.</p></div>
+        <div class="menu-grid">
+          <article class="menu-card">
+            <div class="food-image"><img src="https://images.unsplash.com/photo-1561651823-34feb02250e4?auto=format&fit=crop&w=900&q=85" alt="Свіжа шаурма в лаваші з овочами та м'ясом" loading="lazy"><span class="size-label">S</span></div>
+            <div class="menu-info"><div><h3>Міні</h3><p>Компактна порція для легкого перекусу.</p></div><div class="price">100 <small>грн</small></div></div>
+            <button class="card-order js-order" data-product="Міні">Замовити <span aria-hidden="true">↗</span></button>
+          </article>
+          <article class="menu-card featured">
+            <div class="food-image"><img src="https://images.unsplash.com/photo-1529006557810-274b9b2fc783?auto=format&fit=crop&w=900&q=85" alt="Апетитна шаурма з м'ясом, овочами та соусом" loading="lazy"><span class="size-label">M</span><span class="popular">ХІТ</span></div>
+            <div class="menu-info"><div><h3>Звичайна</h3><p>Збалансований смак, коли хочеться ситно.</p></div><div class="price">150 <small>грн</small></div></div>
+            <button class="card-order js-order" data-product="Звичайна">Замовити <span aria-hidden="true">↗</span></button>
+          </article>
+          <article class="menu-card">
+            <div class="food-image"><img src="https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=900&q=85" alt="Велика шаурма з щедрою начинкою" loading="lazy"><span class="size-label">L</span></div>
+            <div class="menu-info"><div><h3>Подвійна</h3><p>Більше начинки для великого апетиту.</p></div><div class="price">210 <small>грн</small></div></div>
+            <button class="card-order js-order" data-product="Подвійна">Замовити <span aria-hidden="true">↗</span></button>
+          </article>
+        </div>
+        <p class="price-note">Ціни вказані у гривнях.</p>
+      </div>
+    </section>
+
+    <section class="about-section section-pad" id="about">
+      <div class="container about-grid">
+        <div class="about-photo"><img src="https://images.unsplash.com/photo-1561758033-d89a9ad46330?auto=format&fit=crop&w=1100&q=85" alt="Свіжоприготована шаурма на столі" loading="lazy"><span class="photo-caption">СМАК, ЯКИЙ ЗАПАМ’ЯТОВУЄТЬСЯ</span></div>
+        <div class="about-copy"><p class="eyebrow">НАША ІСТОРІЯ</p><h2>НЕ ПРОСТО<br><em>ШАУРМА.</em></h2><p>«Курдіш» — це місце, де прості інгредієнти стають приводом зробити паузу й насолодитися моментом. Ми любимо щедру начинку, свіжі продукти та зрозумілий смак.</p><p>Заходь сам або бери друзів — для хорошого перекусу завжди знайдеться привід.</p><a class="btn" href="#contacts">Знайти нас <span aria-hidden="true">→</span></a></div>
+      </div>
+    </section>
+
+    <section class="contact-section section-pad" id="contacts">
+      <div class="container contact-grid">
+        <div><p class="eyebrow">ЧЕКАЄМО НА ТЕБЕ</p><h2>ЗАХОДЬ<br><em>НА ШАУРМУ</em></h2><p class="contact-intro">Завітай до «Курдіш» або зателефонуй, щоб уточнити деталі замовлення.</p></div>
+        <div class="contact-details">
+          <div class="contact-item"><span>АДРЕСА</span><strong>Вкажіть адресу закладу</strong></div>
+          <div class="contact-item"><span>ГРАФІК РОБОТИ</span><strong>Щодня · години уточнюються</strong></div>
+          <div class="contact-item"><span>ТЕЛЕФОН</span><strong><a href="tel:+380000000000">+38 (000) 000-00-00</a></strong></div>
+          <button class="btn js-order">Зробити замовлення <span aria-hidden="true">↗</span></button>
+          <p class="placeholder-note">Адресу, графік і номер телефону потрібно замінити на актуальні дані закладу.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-wrap"><a class="brand footer-brand" href="#top"><span class="brand-mark">К</span><span>КУРДІШ<span class="brand-dot">.</span></span></a><p>© <span id="year"></span> Курдіш. Смачного!</p><div class="socials"><a href="#contacts" aria-label="Instagram — контакт закладу">Instagram ↗</a><a href="#contacts" aria-label="TikTok — контакт закладу">TikTok ↗</a></div></div></footer>
+
+  <dialog class="order-dialog" aria-labelledby="dialog-title">
+    <button class="dialog-close" aria-label="Закрити вікно">×</button>
+    <p class="eyebrow dark-eyebrow">ТВІЙ ВИБІР</p><h2 id="dialog-title">ЗАМОВЛЕННЯ</h2>
+    <form id="order-form">
+      <label for="product">Шаурма</label><select id="product" name="product"><option value="Міні — 100 грн">Міні — 100 грн</option><option value="Звичайна — 150 грн" selected>Звичайна — 150 грн</option><option value="Подвійна — 210 грн">Подвійна — 210 грн</option></select>
+      <label for="quantity">Кількість</label><input id="quantity" name="quantity" type="number" min="1" max="20" value="1" required>
+      <label for="customer-phone">Твій номер телефону</label><input id="customer-phone" name="phone" type="tel" autocomplete="tel" placeholder="+380..." required>
+      <button class="btn form-submit" type="submit">Підготувати замовлення <span aria-hidden="true">→</span></button>
+      <p class="form-hint">Це демонстраційна форма: вона покаже підсумок, але не надсилає замовлення до закладу.</p>
+      <p id="order-result" class="order-result" role="status" aria-live="polite"></p>
+    </form>
+  </dialog>
+</body>
+</html>
